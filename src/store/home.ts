@@ -2,7 +2,7 @@ import { create } from "zustand";
 import Cursor from "@/assets/cursor.svg"
 import Anthropic from "@/assets/anthropic.svg"
 import Perp from "@/assets/perp.png"
-import X from "@/assets/x.svg"
+import Meta from "@/assets/meta.svg"
 import OpenAI from "@/assets/openai.svg"
 import Vercel from "@/assets/vercel.svg"
 import Coinbase from "@/assets/coinbase.svg"
@@ -24,7 +24,7 @@ type HomeState = {
 }
 export const useHomeState = create<HomeState>(() => ({
     backers: [
-        { name: 'X', image: X },
+        { name: 'Meta', image: Meta },
         { name: 'Cursor', image: Cursor },
         { name: 'Coinbase', image: Coinbase },
         { name: 'Binance', image: Binance },
@@ -34,7 +34,7 @@ export const useHomeState = create<HomeState>(() => ({
         { name: 'OpenAI', image: OpenAI },
     ],
     carousel: [
-        { name: 'X', image: Scroll1, text: "How Perplexity transformed its documentation into an AI-native developer experience that matches the pace of its product development" },
+        { name: 'Meta', image: Scroll1, text: "How Perplexity transformed its documentation into an AI-native developer experience that matches the pace of its product development" },
         { name: 'Cursor', image: Scroll1, text: "How Perplexity transformed its documentation into an AI-native developer experience that matches the pace of its product development" },
         { name: 'Vercel', image: Scroll1, text: "How Perplexity transformed its documentation into an AI-native developer experience that matches the pace of its product development" },
         { name: 'Anthropic', image: Scroll1, text: "How Perplexity transformed its documentation into an AI-native developer experience that matches the pace of its product development" },

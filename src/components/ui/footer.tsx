@@ -1,7 +1,8 @@
 import { memo } from "react";
 import ReactLogo from "@/assets/react.svg";
 import { Button } from "./button";
-import { AxeIcon } from "lucide-react";
+import X from "@/assets/x.svg";
+import Github from "@/assets/github.svg";
 const Footer = memo(() => {
   return (
     <footer className="w-full border bg-accent py-4 rounded-md">
@@ -20,12 +21,12 @@ const Footer = memo(() => {
             <div className="grid gap-2 grid-cols-2">
               <div>
                 <Button variant="outline" size="icon" aria-label="Submit">
-                  <AxeIcon />
+                  <img width={16} height={16} src={X} alt="x-icon" />
                 </Button>
               </div>
               <div>
                 <Button variant="outline" size="icon" aria-label="Submit">
-                  <AxeIcon />
+                  <img width={16} height={16} src={Github} alt="github-icon" />
                 </Button>
               </div>
             </div>
