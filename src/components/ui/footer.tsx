@@ -5,9 +5,9 @@ import X from "@/assets/x.svg";
 import Github from "@/assets/github.svg";
 const Footer = memo(() => {
   return (
-    <footer className="w-full border bg-accent py-4 rounded-md">
+    <footer className="w-full border bg-accent py-4">
       <div className="max-w-5xl mx-auto px-4">
-        <div className="grid grid-cols-2 gap-4 mb-4">
+        <div className="grid grid-cols-2 gap-4 mb-4 border-b border-muted space-y-6">
           <div className="logo-box">
             <img
               src={ReactLogo}

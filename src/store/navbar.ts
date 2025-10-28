@@ -28,7 +28,7 @@ export const useNavbarStore = create<NavbarState>((set) => ({
     activeLink: "Home",
     setActiveLink: (link) => set({ activeLink: link }),
     items: [
-        { label: "Docs", path: "/documentation" },
+        { label: "Documentation", path: "/documentation" },
         { label: "Resources", path: "/resources" },
         { label: "Team", path: "/team" },
         { label: "Customers", path : "/customers"},

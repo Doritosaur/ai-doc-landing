@@ -51,7 +51,7 @@ const Navbar = memo(() => {
                 key={item.label}
                 className={`transition-colors cursor-pointer py-1 rounded-full px-3 ${
                   activeLink === item.label
-                    ? "text-primary"
+                    ? ""
                     : "hover:bg-muted"
                 }`}
                 onClick={() => setActiveLink(item.label)}

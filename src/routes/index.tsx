@@ -32,14 +32,14 @@ function Index() {
             <div className="grid grid-cols-1 gap-6 mt-20">
               <div className="flex align-center justify-center">
                 <div className="max-w-[480px]">
-                  <h1 className="text-4xl text-center font-extrabold tracking-tight">
+                  <h1 className="text-4xl text-center font-bold tracking-tight">
                     The Intelligent Document Platform
                   </h1>
                 </div>
               </div>
               <div className="flex align-center justify-center">
                 <div className="max-w-[480px]">
-                  <h3 className="text-xl text-center tracking-tight">
+                  <h3 className="text-xl text-center tracking-tight ">
                     Meet the next generation of documentation. AI-native,
                     beautiful out-of-the-box, and built for collaboration.
                   </h3>
@@ -184,7 +184,7 @@ function Index() {
           <Section classNames="py-24">
             <div className="flex justify-between flex-col md:flex-row gap-6 pb-12">
               <div className="flex flex-col gap-4 max-w-[40rem]">
-                <h4 className="text-brand font-mono text-md font-medium leading-[150%] tracking-[0.6px] uppercase max-md:text-center text-primary">
+                <h4 className="text-brand font-mono text-md font-medium leading-[150%] tracking-[0.6px] uppercase text-left text-primary">
                   Enterprise-reinvention
                 </h4>
                 <h3 className="text-4xl font-bold md:!text-left">
@@ -198,7 +198,7 @@ function Index() {
               <Button
                 variant={"default"}
                 data-slot="button"
-                className="inline-flex items-center outline-offset-2 h-fit justify-center md:mt-auto max-md:w-fit max-md:mx-auto mr-1"
+                className="inline-flex md:items-center outline-offset-2 h-fit md:justify-center md:mt-auto max-md:w-fit mr-1"
               >
                 Explore for enterprise
               </Button>
