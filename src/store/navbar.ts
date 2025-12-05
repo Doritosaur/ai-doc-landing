@@ -35,7 +35,7 @@ export const useNavbarStore = create<NavbarState>((set) => ({
         { label: "Pricing", path : "/pricing"},
     ],
     actions: [
-        { label: "Try now", path: "/demo", variant: "outline", onClick: () => console.log("Get a demo clicked") },
+        { label: "Try now", path: "/contact", variant: "outline", onClick: () => console.log("Get a demo clicked") },
         { label: "Get in touch", path: "/contact", variant: "default", onClick: () => console.log("Sign up clicked") },
     ],
     setActions: (actions) => set({ actions }),

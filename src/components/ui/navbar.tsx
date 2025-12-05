@@ -62,6 +62,7 @@ const Navbar = memo(() => {
           </div>
           <div className="hidden sm:flex items-center space-x-4 cursor-pointer">
             {actions.map((action) => (
+              <Link to={action.path} key={action.label}>
               <Button
                 key={action.label}
                 variant={action.variant}
@@ -69,6 +70,7 @@ const Navbar = memo(() => {
               >
                 {action.label}
               </Button>
+              </Link>
             ))}
           </div>
         </div>
@@ -113,6 +115,7 @@ const Navbar = memo(() => {
           </div>
           <div className="p-6 space-y-4 border-t border">
             {actions.map((action) => (
+              <Link to={action.path} key={action.label}>
               <Button
                 key={action.label}
                 variant={action.variant}
@@ -121,6 +124,7 @@ const Navbar = memo(() => {
               >
                 {action.label}
               </Button>
+              </Link>
             ))}
           </div>
         </div>
