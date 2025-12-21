@@ -1,4 +1,12 @@
 @font-face {
+  font-family: "IBMPlexSans";
+  src: url("fonts/IBMPlexSans.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
   font-family: 'icomoon';
   src: url('fonts/icomoon.eot?2uh55z');
   src: url('fonts/icomoon.eot?2uh55z#iefix') format('embedded-opentype'),

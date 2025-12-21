@@ -84,7 +84,7 @@ function Index() {
             <div className="grid grid-cols-1 gap-4">
               <div className="flex align-center justify-center">
                 <div className="max-w-[480px]">
-                  <h1 className="text-4xl text-center font-extrabold tracking-tight">
+                  <h1 className="text-4xl text-center font-medium tracking-tight">
                     Built for the intelligence age
                   </h1>
                 </div>
@@ -126,7 +126,7 @@ function Index() {
                 </p>
               </div>
             </div>
-            <div className="border">
+            <div className="border rounded-md">
               <div className="p-6 flex flex-col gap-4">
                 <p className="text-brand font-mono text-xs font-medium leading-[150%] tracking-[0.6px] uppercase text-primary">
                   agent
@@ -153,7 +153,7 @@ function Index() {
             </div>
             <div className="flex align-center justify-center">
               <div className="max-w-[480px]">
-                <h1 className="text-2xl text-center font-extrabold tracking-tight">
+                <h1 className="text-2xl text-center font-medium tracking-tight">
                   Intelligent assistance for your users
                 </h1>
               </div>
@@ -196,7 +196,7 @@ function Index() {
                 </p>
               </div>
               <Button
-                variant={"default"}
+                variant={"primary"}
                 data-slot="button"
                 className="inline-flex md:items-center outline-offset-2 h-fit md:justify-center md:mt-auto max-md:w-fit mr-1"
               >
@@ -243,7 +243,7 @@ function Index() {
             </div>
             <div className="flex align-center justify-center">
               <div className="max-w-[480px]">
-                <h1 className="text-4xl text-center font-extrabold tracking-tight">
+                <h1 className="text-4xl text-center font-medium tracking-tight">
                   Unlock knowledge for any industry
                 </h1>
               </div>
@@ -288,7 +288,7 @@ function Index() {
             <div className="grid grid-cols-1 gap-4">
               <div className="flex align-center justify-center">
                 <div className="max-w-[480px]">
-                  <h1 className="text-4xl text-center font-extrabold tracking-tight">
+                  <h1 className="text-4xl text-center font-medium tracking-tight">
                     Make documentation your winning advantage
                   </h1>
                 </div>
@@ -304,7 +304,7 @@ function Index() {
             </div>
 
             <div className="flex gap-4 items-center mt-12 justify-center">
-              <Button variant={"default"}>Get Started for free</Button>
+              <Button variant={"primary"}>Get Started for free</Button>
               <Button variant={"outline"}>Get a demo</Button>
             </div>
           </div>

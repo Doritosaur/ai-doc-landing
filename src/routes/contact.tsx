@@ -120,7 +120,8 @@ function RouteComponent() {
             <div className="flex justify-end mt-4">
               <Button
               type="submit"
-              className="inline-flex items-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-black hover:bg-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-500"
+              variant={'primary'}
+              className="px-4 py-2"
               aria-label="Book a demo"
               >
               Book a demo

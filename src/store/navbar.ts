@@ -7,7 +7,7 @@ type NavbarItem = {
 type NavbarAction = {
     label: string;
     path: string;
-    variant: "outline" | "secondary" | "default";
+    variant: "outline" | "secondary" | "default" | "primary";
     onClick: () => void;
 }
 
@@ -29,14 +29,14 @@ export const useNavbarStore = create<NavbarState>((set) => ({
     setActiveLink: (link) => set({ activeLink: link }),
     items: [
         { label: "Documentation", path: "/documentation" },
-        { label: "Resources", path: "/resources" },
-        { label: "Team", path: "/team" },
+        { label: "Team", path: "/" },
         { label: "Customers", path : "/customers"},
         { label: "Pricing", path : "/pricing"},
+        { label: "Github", path : "/"},
     ],
     actions: [
-        { label: "Try now", path: "/contact", variant: "outline", onClick: () => console.log("Get a demo clicked") },
-        { label: "Get in touch", path: "/contact", variant: "default", onClick: () => console.log("Sign up clicked") },
+        { label: "Contact sales", path: "/contact", variant: "outline", onClick: () => console.log("Get a demo clicked") },
+        { label: "Start for free", path: "/contact", variant: "primary", onClick: () => console.log("Sign up clicked") },
     ],
     setActions: (actions) => set({ actions }),
     setItems: (items) => set({ items }),

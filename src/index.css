@@ -123,3 +123,10 @@
     @apply bg-background text-foreground;
   }
 }
+
+@theme {
+  --font-inter: "IBMPlexSans", sans-serif;
+}
+body {
+  font-family: var(--font-inter);
+}
