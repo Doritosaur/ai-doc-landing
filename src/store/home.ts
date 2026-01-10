@@ -8,7 +8,6 @@ import Vercel from "@/assets/vercel.svg"
 import Coinbase from "@/assets/coinbase.svg"
 import Binance from "@/assets/binance.svg"
 
-import Scroll1 from "@/assets/scroll1.webp"
 type Backers = {
     name: string,
     image: string
@@ -34,10 +33,10 @@ export const useHomeState = create<HomeState>(() => ({
         { name: 'OpenAI', image: OpenAI },
     ],
     carousel: [
-        { name: 'Meta', image: Scroll1, text: "How Perplexity transformed its documentation into an AI-native developer experience that matches the pace of its product development" },
-        { name: 'Cursor', image: Scroll1, text: "How Perplexity transformed its documentation into an AI-native developer experience that matches the pace of its product development" },
-        { name: 'Vercel', image: Scroll1, text: "How Perplexity transformed its documentation into an AI-native developer experience that matches the pace of its product development" },
-        { name: 'Anthropic', image: Scroll1, text: "How Perplexity transformed its documentation into an AI-native developer experience that matches the pace of its product development" },
-        { name: 'OpenAI', image: Scroll1, text: "How Perplexity transformed its documentation into an AI-native developer experience that matches the pace of its product development" },
+        { name: 'Meta', image: Meta, text: "Lumina allowed Meta to unify 50+ internal libraries into a single searchable knowledge graph." },
+        { name: 'Cursor', image: Cursor, text: "Cursor's AI features are powered by Lumina's structured API, delivering context-aware answers to millions of devs." },
+        { name: 'Vercel', image: Vercel, text: "Vercel reduced support ticket volume by 40% after implementing Lumina's predictive documentation engine." },
+        { name: 'Anthropic', image: Anthropic, text: "Anthropic uses Lumina to maintain safety protocols and research notes, ensuring version-controlled compliance." },
+        { name: 'OpenAI', image: OpenAI, text: "Accelerating AGI research requires perfect information flow. Lumina is the backbone of our internal knowledge." },
     ]
 }))

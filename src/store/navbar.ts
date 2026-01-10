@@ -28,11 +28,11 @@ export const useNavbarStore = create<NavbarState>((set) => ({
     activeLink: "Home",
     setActiveLink: (link) => set({ activeLink: link }),
     items: [
-        { label: "Documentation", path: "/documentation" },
-        { label: "Team", path: "/" },
-        { label: "Customers", path : "/customers"},
-        { label: "Pricing", path : "/pricing"},
-        { label: "Github", path : "/"},
+        { label: "Documentation", path: "https://github.com/amanneox/landing-001/tree/main#readme" },
+        //   { label: "Team", path: "/" },
+        { label: "Customers", path: "/customers" },
+        { label: "Pricing", path: "/pricing" },
+        { label: "Github", path: "https://github.com/amanneox/landing-001" },
     ],
     actions: [
         { label: "Contact sales", path: "/contact", variant: "outline", onClick: () => console.log("Get a demo clicked") },

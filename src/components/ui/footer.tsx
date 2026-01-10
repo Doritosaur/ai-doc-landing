@@ -33,7 +33,7 @@ const Footer = memo(() => {
           </div>
         </div>
         <p className="text-center text-sm">
-          &copy; {new Date().getFullYear()} Company Name. Inc.
+          &copy; {new Date().getFullYear()} Lumina. Inc.
         </p>
       </div>
     </footer>

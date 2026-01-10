@@ -1,7 +1,7 @@
 import Section from "@/components/ui/Section";
 import { createFileRoute } from "@tanstack/react-router";
 import FeaturedStoryBg from "@/assets/featured-story.svg";
-import { useCustomersStore } from "@/store/customers";
+import { useCustomersStore, type Story } from "@/store/customers";
 export const Route = createFileRoute("/customers")({
   component: RouteComponent,
 });
@@ -13,7 +13,7 @@ function RouteComponent() {
     <Section classNames="mt-20 mb-20">
       <div>
         <div className="grid gap-4 grid-cols-1 md:grid-cols-2">
-          {customers.map((customer: any, idx: number) => (
+          {customers.map((customer: Story, idx: number) => (
             <div
               key={idx}
               className={`customer-story w-full ${customer?.featured ? "col-span-2" : ""}`}
@@ -29,7 +29,7 @@ function RouteComponent() {
                   loading="lazy"
                   decoding="async"
                   data-nimg="fill"
-                  src={customer?.image ?? FeaturedStoryBg}
+                  src={customer?.imageUrl ?? FeaturedStoryBg}
                   className="absolute inset-0 h-full w-full object-cover object-center scale-[1.15] select-none bg-background-invert/20"
                   style={{ backfaceVisibility: "hidden", color: "transparent" }}
                 />
@@ -38,7 +38,7 @@ function RouteComponent() {
                 </p>
                 <h3 className="text-white text-2xl mt-4 font-medium tracking-[-0.24px] max-w-[28rem] relative z-10">
                   {customer?.title ??
-                    "Learn how Coinbase builds AI-native developer experiences with Mintlify"}
+                    "Build AI-native experiences with Lumina"}
                 </h3>
                 <div className="mt-8 z-10 text-white hover:text-white w-fit">
                   <span className="group font-medium flex items-center gap-1.5 text-[15px] leading-[150%]">
@@ -50,21 +50,21 @@ function RouteComponent() {
                   <div className="mt-auto flex items-start gap-7 relative z-10">
                     <div className="flex flex-col gap-2 w-[12rem]">
                       <p className="text-white text-[2.5rem] leading-[110%] tracking-[-0.8px]">
-                        {customer?.metrics?.[0]?.value ?? "+50x"}
+                        {customer?.metrics?.[0]?.metric ?? "+50x"}
                       </p>
                       <p className="text-white/80 text-sm leading-6 text-balance">
-                        {customer?.metrics?.[0]?.label ??
+                        {customer?.metrics?.[0]?.description ??
                           "Faster deployment time"}
                       </p>
                     </div>
 
                     <div className="flex flex-col gap-2 w-[12rem]">
                       <p className="text-white text-[2.5rem] leading-[110%] tracking-[-0.8px]">
-                        {customer?.metrics?.[1]?.value ?? "12+"}
+                        {customer?.metrics?.[1]?.metric ?? "12+"}
                       </p>
                       <p className="text-white/80 text-sm leading-6">
-                        {customer?.metrics?.[1]?.label ??
-                          "Products serviced including Base, and Coinbase Wallet"}
+                        {customer?.metrics?.[1]?.description ??
+                          "Products serviced globally"}
                       </p>
                     </div>
                   </div>

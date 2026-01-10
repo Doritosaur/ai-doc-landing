@@ -30,7 +30,7 @@ const Navbar = memo(() => {
                 height={28}
                 className="mr-2"
               />
-              LOGO
+              Lumina
             </div>
           </Link>
           <button
@@ -49,11 +49,12 @@ const Navbar = memo(() => {
               <Link
                 to={item.path}
                 key={item.label}
-                className={`transition-colors cursor-pointer py-1 rounded-full px-3 ${
-                  activeLink === item.label
-                    ? ""
-                    : "hover:bg-muted"
-                }`}
+                target={item.path.startsWith("http") ? "_blank" : undefined}
+                rel={item.path.startsWith("http") ? "noreferrer" : undefined}
+                className={`transition-colors cursor-pointer py-1 rounded-full px-3 ${activeLink === item.label
+                  ? ""
+                  : "hover:bg-muted"
+                  }`}
                 onClick={() => setActiveLink(item.label)}
               >
                 {item.label}
@@ -63,13 +64,13 @@ const Navbar = memo(() => {
           <div className="hidden sm:flex items-center space-x-4 cursor-pointer">
             {actions.map((action) => (
               <Link to={action.path} key={action.label}>
-              <Button
-                key={action.label}
-                variant={action.variant}
-                onClick={action.onClick}
-              >
-                {action.label}
-              </Button>
+                <Button
+                  key={action.label}
+                  variant={action.variant}
+                  onClick={action.onClick}
+                >
+                  {action.label}
+                </Button>
               </Link>
             ))}
           </div>
@@ -99,11 +100,12 @@ const Navbar = memo(() => {
               <Link
                 to={item.path}
                 key={item.label}
-                className={`font-semibold text-lg transition-colors cursor-pointer ${
-                  activeLink === item.label
-                    ? "text-primary"
-                    : "hover:text-primary"
-                }`}
+                target={item.path.startsWith("http") ? "_blank" : undefined}
+                rel={item.path.startsWith("http") ? "noreferrer" : undefined}
+                className={`font-semibold text-lg transition-colors cursor-pointer ${activeLink === item.label
+                  ? "text-primary"
+                  : "hover:text-primary"
+                  }`}
                 onClick={() => {
                   setActiveLink(item.label);
                   setIsOpen(false);
@@ -116,14 +118,14 @@ const Navbar = memo(() => {
           <div className="p-6 space-y-4 border-t border">
             {actions.map((action) => (
               <Link to={action.path} key={action.label}>
-              <Button
-                key={action.label}
-                variant={action.variant}
-                className="w-full"
-                onClick={action.onClick}
-              >
-                {action.label}
-              </Button>
+                <Button
+                  key={action.label}
+                  variant={action.variant}
+                  className="w-full"
+                  onClick={action.onClick}
+                >
+                  {action.label}
+                </Button>
               </Link>
             ))}
           </div>

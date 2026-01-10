@@ -32,29 +32,29 @@ type PricingState = {
 
 const defaultPlans: PricingPlan[] = [
   {
-    id: "hobby",
-    name: "Hobby",
-    description: "For individuals",
+    id: "starter",
+    name: "Starter",
+    description: "For side projects",
     priceMonthly: 0,
     priceYearly: 0,
-    features: ["Basic features"],
+    features: ["Community support", "1 Knowledge Base", "Basic AI Indexing"],
   },
   {
-    id: "pro",
-    name: "Pro",
-    description: "For teams and professionals",
-    priceMonthly: 29,
-    priceYearly: 290,
-    features: ["All Hobby features", "Team seats", "Priority support"],
+    id: "growth",
+    name: "Growth",
+    description: "For scaling teams",
+    priceMonthly: 49,
+    priceYearly: 490,
+    features: ["Everything in Starter", "5 Knowledge Bases", "API Access", "Prioritized Support"],
     featured: true,
   },
   {
-    id: "enterprise",
-    name: "Enterprise",
-    description: "For large organisations",
-    priceMonthly: 99,
-    priceYearly: 990,
-    features: ["SLA", "Dedicated support", "Custom integrations"],
+    id: "scale",
+    name: "Scale",
+    description: "For large organizations",
+    priceMonthly: 199,
+    priceYearly: 1990,
+    features: ["Everything in Growth", "Unlimited Knowledge Bases", "SSO & SAML", "Dedicated Success Manager"],
   },
 ];
 
@@ -76,7 +76,7 @@ const defaultFaqs: FAQItem[] = [
 export const usePricingStore = create<PricingState>((set) => ({
   plans: defaultPlans,
   billingCycle: "monthly",
-  selectedPlanId: "pro",
+  selectedPlanId: "growth",
   isCheckoutOpen: false,
 
   faqs: defaultFaqs,

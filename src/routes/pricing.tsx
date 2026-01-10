@@ -23,7 +23,7 @@ function RouteComponent() {
     if (!plans || plans.length === 0) {
       setPlans(plans);
     }
-  }, [plans.length, setPlans]);
+  }, [plans, plans.length, setPlans]);
 
   return (
     <Section classNames="pricing-box mt-20">
@@ -49,7 +49,7 @@ function RouteComponent() {
             id="price-mode"
             checked={billingCycle === "yearly"}
             onCheckedChange={(v: boolean | "on" | "off") =>
-              setBillingCycle(!!v ? "yearly" : "monthly")
+              setBillingCycle(v ? "yearly" : "monthly")
             }
           />
           <Label htmlFor="price-mode">Yearly</Label>

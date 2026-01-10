@@ -1,11 +1,15 @@
 import { create } from "zustand";
+import FeaturedStory from "@/assets/featured-story.svg";
 
-type Story = {
+export type Story = {
     id: string;
     title: string;
     description: string;
     imageUrl: string;
     linkUrl: string;
+    imageAlt?: string;
+    label?: string;
+    cta?: string;
     metrics?: {
         metric: string;
         description: string;
@@ -19,64 +23,64 @@ type CustomersState = {
 const CustomerStory: Story[] = [
     {
         id: "coinbase",
-        title: "Learn how Coinbase builds AI-native developer experiences with XYZ",
-        description: "Discover how Coinbase leverages XYZ to create seamless AI-native developer experiences, enhancing productivity and innovation.",
-        imageUrl: "/assets/customers/coinbase-story.png",
+        title: "Coinbase unifies developer docs with Lumina",
+        description: "Scaling trust in the crypto economy requires crystal clear documentation. Lumina delivers.",
+        imageUrl: FeaturedStory,
         linkUrl: "/customers/coinbase",
         metrics: [
             {
-                metric: "+50x",
-                description: "Faster deployment time",
+                metric: "3x",
+                description: "Faster onboarding",
             },
             {
-                metric: "12+",
-                description: "Products serviced including Base, and Coinbase Wallet",
+                metric: "100%",
+                description: "Uptime on API docs",
             },
         ],
         featured: true,
     },
     {
         id: "openai",
-        title: "How OpenAI Accelerates Developer Onboarding with XYZ",
-        description: "See how OpenAI uses XYZ to streamline developer onboarding, making it easier for new team members to get up to speed quickly.",
-        imageUrl: "/assets/customers/openai-story.png",
+        title: "OpenAI: Documenting the future of AI",
+        description: "How OpenAI uses Lumina to keep their API reference pristine and up-to-date automatically.",
+        imageUrl: FeaturedStory,
         linkUrl: "/customers/openai",
     },
     {
         id: "github",
-        title: "GitHub's Journey to Enhanced Documentation with XYZ",
-        description: "Explore how GitHub improved its documentation process using XYZ, resulting in clearer and more accessible resources for developers.",
-        imageUrl: "/assets/customers/github-story.png",
+        title: "GitHub Copilot meets Lumina",
+        description: "Integrating documentation directly into the IDE with Lumina's advanced API.",
+        imageUrl: FeaturedStory,
         linkUrl: "/customers/github",
     },
     {
-        id: "new_customer",
-        title: "New Customer's Journey with XYZ",
-        description: "Discover how our new customer successfully integrated XYZ into their workflow, resulting in significant improvements.",
-        imageUrl: "/assets/customers/new-customer-story.png",
-        linkUrl: "/customers/new_customer",
+        id: "stripe",
+        title: "Stripe's legendary docs, powered by Lumina",
+        description: "Maintaing the gold standard of developer experience with our automated tooling.",
+        imageUrl: FeaturedStory,
+        linkUrl: "/customers/stripe",
     },
     {
-        id: "another_customer",
-        title: "Another Customer's Journey with XYZ",
-        description: "Learn how another customer benefited from using XYZ in their development process.",
-        imageUrl: "/assets/customers/another-customer-story.png",
-        linkUrl: "/customers/another_customer",
+        id: "linear",
+        title: "Linear: Methodical product development",
+        description: "Aligning product specs with user-facing docs using Lumina sync.",
+        imageUrl: FeaturedStory,
+        linkUrl: "/customers/linear",
     },
     {
-        id: "third_customer",
-        title: "Third Customer's Journey with XYZ",
-        description: "See the positive impact XYZ had on our third customer's development workflow.",
-        imageUrl: "/assets/customers/third-customer-story.png",
-        linkUrl: "/customers/third_customer",
+        id: "vercel",
+        title: "Vercel: Ship fast, document faster",
+        description: "Keeping edge middleware documentation in sync with rapid deployments.",
+        imageUrl: FeaturedStory,
+        linkUrl: "/customers/vercel",
     },
     {
-        id: "fourth_customer",
-        title: "Fourth Customer's Journey with XYZ",
-        description: "Find out how our fourth customer enhanced their development process with XYZ.",
-        imageUrl: "/assets/customers/fourth-customer-story.png",
-        linkUrl: "/customers/fourth_customer",
-    }
+        id: "supabase",
+        title: "Supabase: The Open Source Firebase",
+        description: "Managing massive open source contributions to documentation with Lumina moderation.",
+        imageUrl: FeaturedStory,
+        linkUrl: "/customers/supabase",
+    },
 ]
 
 export const useCustomersStore = create<CustomersState>((set) => ({
