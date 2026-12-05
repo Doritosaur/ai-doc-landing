@@ -1,7 +1,7 @@
 import { memo } from "react";
 import { Link } from "@tanstack/react-router";
 import { Button } from "./button";
-import { Zap, Github, Twitter, Linkedin, Youtube } from "lucide-react";
+import { Github, Twitter, Linkedin, Youtube } from "lucide-react";
 
 const footerLinks = {
   product: [
@@ -37,9 +37,7 @@ const Footer = memo(() => {
           {/* Brand */}
           <div className="col-span-2">
             <Link to="/" className="flex items-center gap-2 mb-4">
-              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-primary/70 flex items-center justify-center">
-                <Zap className="w-5 h-5 text-primary-foreground" />
-              </div>
+              <img src="/logo.svg" alt="Lumina" className="w-8 h-8" />
               <span className="font-bold text-xl tracking-tight">Lumina</span>
             </Link>
             <p className="text-sm text-muted-foreground mb-6 max-w-xs">

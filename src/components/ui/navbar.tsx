@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "./button";
 import { useNavbarStore } from "@/store/navbar";
 import { Link } from "@tanstack/react-router";
-import { Menu, X, Zap } from "lucide-react";
+import { Menu, X } from "lucide-react";
 
 const Navbar = memo(() => {
   const items = useNavbarStore((s) => s.items);
@@ -44,11 +44,11 @@ const Navbar = memo(() => {
             {/* Logo */}
             <Link to="/" className="flex items-center gap-2 group">
               <motion.div 
-                className="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-primary/70 flex items-center justify-center"
+                className="w-8 h-8"
                 whileHover={{ scale: 1.1, rotate: 5 }}
                 transition={{ type: "spring", stiffness: 400, damping: 10 }}
               >
-                <Zap className="w-5 h-5 text-primary-foreground" />
+                <img src="/logo.svg" alt="Lumina" className="w-8 h-8" />
               </motion.div>
               <span className="font-bold text-xl tracking-tight">Lumina</span>
             </Link>
